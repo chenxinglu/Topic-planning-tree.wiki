@@ -30,6 +30,10 @@ Welcome to the Topic-planning-tree wiki!
 
 ## NLP
 
+## 算法
+### 数值优化
+### 高维统计
+
 # 三、前端
 ## Vue（A）
 ## JavaScript
