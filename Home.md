@@ -57,4 +57,6 @@ Welcome to the Topic-planning-tree wiki!
 ## MySQL （A）
 
 # 八、其他
+## 计算机图形学
+
 * 思维导图
