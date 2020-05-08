@@ -5,6 +5,7 @@ Welcome to the Topic-planning-tree wiki!
 ### Java入门
 ### Java实战
 ### Java后端
+### 大话Java、漫画Java
 
 ## C、C++（A）
 ### C入门
