@@ -1,4 +1,7 @@
 Welcome to the Topic-planning-tree wiki!
+
+目前在卖品种都是比较进阶的：艺术、进阶 、梦工厂、 之道、信条、深层……
+
 # 一、语言
 
 ## Java （A）
