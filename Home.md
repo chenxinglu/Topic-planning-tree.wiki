@@ -65,5 +65,7 @@ Welcome to the Topic-planning-tree wiki!
 ## 计算机图形学（B）
 ## 爬虫（A）
 ## 区块链（A/B+）
+## Excel入门、VBA和数据分析、Excel+Python
+## 统计学
 
 * 思维导图
