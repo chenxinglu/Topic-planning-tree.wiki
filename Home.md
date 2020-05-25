@@ -10,6 +10,7 @@ Welcome to the Topic-planning-tree wiki!
 ### Java实战
 ### Java后端
 ### 大话Java、漫画Java
+### JVM
 
 ## C、C++（A）
 ### C入门
@@ -61,6 +62,7 @@ Welcome to the Topic-planning-tree wiki!
 
 # 七、数据库
 ## MySQL （A）
+### Kfaka
 
 # 八、其他
 ## 计算机图形学（B）
