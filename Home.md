@@ -73,3 +73,4 @@ Welcome to the Topic-planning-tree wiki!
 ## 统计学
 
 * 思维导图
+* 逻辑思维
